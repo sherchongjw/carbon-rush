@@ -2237,6 +2237,8 @@ def select_footprint(category):
 
         placeholder="Select physical card ID",
 
+        filter_mode=None,
+
         format_func=lambda card_id: (
             f"{card_id} — {database[card_id][0]}"
         ),
@@ -2258,6 +2260,8 @@ def select_action(category):
 
         placeholder="Select physical solution card",
 
+        filter_mode=None,
+
         format_func=lambda action_id: (
             "No action selected"
 
@@ -2271,8 +2275,6 @@ def select_action(category):
 
         key=f"widget_solution_{category}"
     )
-
-
 # ============================================================
 # 17. ORIGINAL FOOTPRINT DISPLAY
 # ============================================================
